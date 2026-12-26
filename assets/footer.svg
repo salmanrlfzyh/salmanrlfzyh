@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 58" width="100%" role="img" aria-label="Salma Profile Footer">
+  <defs>
+    <linearGradient id="footGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFF0F5" />
+      <stop offset="50%" stop-color="#FCE7F3" />
+      <stop offset="100%" stop-color="#FFF0F5" />
+    </linearGradient>
+  </defs>
+  <rect x="4" y="4" width="892" height="50" rx="16" fill="url(#footGrad)" stroke="#F9A8D4" stroke-width="1.2" />
+  <text x="450" y="34" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#9D174D">✦  Salma (salmanrlfzyh24-tech)  ·  Designing &amp; Building with Heart  ✦</text>
+</svg>
