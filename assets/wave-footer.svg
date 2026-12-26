@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 854 115" width="100%" role="img" aria-label="Salma Footer Wave">
+  <defs>
+    <linearGradient id="pinkFootGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#EC4899" />
+      <stop offset="50%" stop-color="#FF69B4" />
+      <stop offset="100%" stop-color="#FF85B3" />
+    </linearGradient>
+  </defs>
+  <!-- Back soft translucent wave -->
+  <path fill="#FF69B4" fill-opacity="0.35" d="M0,45 Q214,0 427,38 Q640,76 854,28 L854,115 L0,115 Z" />
+  <!-- Main smooth pink wave -->
+  <path fill="url(#pinkFootGrad)" d="M0,55 Q205,15 415,48 Q630,82 854,38 L854,115 L0,115 Z" />
+</svg>
