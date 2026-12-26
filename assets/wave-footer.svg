@@ -1,13 +1,24 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 854 115" width="100%" role="img" aria-label="Salma Footer Wave">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 854 120" width="100%" role="img" aria-label="Salma Footer Wave">
   <defs>
     <linearGradient id="pinkFootGrad" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#EC4899" />
       <stop offset="50%" stop-color="#FF69B4" />
-      <stop offset="100%" stop-color="#FF85B3" />
+      <stop offset="100%" stop-color="#FF94C2" />
+    </linearGradient>
+    <linearGradient id="pinkFootBack" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F472B6" />
+      <stop offset="100%" stop-color="#FFD1E6" />
     </linearGradient>
   </defs>
-  <!-- Back soft translucent wave -->
-  <path fill="#FF69B4" fill-opacity="0.35" d="M0,45 Q214,0 427,38 Q640,76 854,28 L854,115 L0,115 Z" />
-  <!-- Main smooth pink wave -->
-  <path fill="url(#pinkFootGrad)" d="M0,55 Q205,15 415,48 Q630,82 854,38 L854,115 L0,115 Z" />
+
+  <!-- Layered silky waves -->
+  <path fill="url(#pinkFootBack)" fill-opacity="0.42" d="M0,42 Q214,0 427,38 Q640,76 854,26 L854,120 L0,120 Z" />
+  <path fill="#FF85B3" fill-opacity="0.48" d="M0,50 Q210,16 425,46 Q645,78 854,34 L854,120 L0,120 Z" />
+  <path fill="url(#pinkFootGrad)" d="M0,58 Q205,18 415,50 Q630,84 854,40 L854,120 L0,120 Z" />
+
+  <!-- Subtle sparkles -->
+  <path d="M98 78 L100 83 L105 85 L100 87 L98 92 L96 87 L91 85 L96 83 Z" fill="#FFFFFF" fill-opacity="0.65" />
+  <path d="M756 72 L758 77 L763 79 L758 81 L756 86 L754 81 L749 79 L754 77 Z" fill="#FFFFFF" fill-opacity="0.65" />
+
+  <text x="427" y="92" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#FFFFFF">Always learning, always building  ♡  salmanrlfzyh24@gmail.com</text>
 </svg>
