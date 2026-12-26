@@ -1,4 +1,4 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=FF69B4&height=180&section=header&text=Hi%2C%20I'm%20Salma!&fontSize=36&fontColor=ffffff&fontAlignY=38&desc=Web%20%26%20Machine%20Learning%20Developer%20%C2%B7%20Unity%20Game%20Developer&descSize=15&descAlignY=60&animation=fadeIn" width="100%" alt="Salma Header" />
+<img src="./assets/wave-header.svg" width="100%" alt="Hi, I'm Salma!" />
 
 <div align="center">
   <a href="mailto:salmanrlfzyh24@gmail.com">
@@ -74,4 +74,4 @@ Hey! I'm **Salma**, a developer working with **Python (Flask)**, **Machine Learn
   <em>Always learning, always building ♡</em> · <a href="mailto:salmanrlfzyh24@gmail.com">salmanrlfzyh24@gmail.com</a>
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=FF69B4&height=110&section=footer" width="100%" alt="Salma Footer" />
+<img src="./assets/wave-footer.svg" width="100%" alt="Salma Footer" />
