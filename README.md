@@ -1,7 +1,7 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=FF85B3&height=120&section=header" width="100%" alt="Salma Pink Header" />
+<img src="./assets/header-banner.png" width="100%" alt="Salma Sakura Portfolio Banner" />
 
 <div align="center">
-  <h1>✨ Hi, I'm Salma — Web, ML &amp; Game Developer ✨</h1>
+  <br/>
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1300&color=EC4899&center=true&vCenter=true&width=450&height=36&lines=Building+Flask+%26+Machine+Learning+Apps;Crafting+Games+in+Unity+%26+C%23;Open+to+Software+Engineering+Roles" alt="Typing SVG" />
   <br/><br/>
   <img src="https://img.shields.io/badge/Status-Open%20to%20Opportunities-DB2777?style=for-the-badge&logo=sparkles&logoColor=white" alt="Open to Opportunities" />
@@ -109,4 +109,4 @@ Hi! I'm **Salma**, a software and game developer focused on building **Flask web
   <em>✧ Always learning, always building with heart. ✧</em>
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=FF85B3&height=115&section=footer" width="100%" alt="Salma Pink Footer" />
+<img src="./assets/footer-banner.png" width="100%" alt="Salma Sakura Footer Banner" />
