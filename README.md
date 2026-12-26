@@ -1,9 +1,6 @@
+<img src="https://capsule-render.vercel.app/api?type=waving&color=FF69B4&height=180&section=header&text=Hi%2C%20I'm%20Salma!&fontSize=36&fontColor=ffffff&fontAlignY=38&desc=Web%20%26%20Machine%20Learning%20Developer%20%C2%B7%20Unity%20Game%20Developer&descSize=15&descAlignY=60&animation=fadeIn" width="100%" alt="Salma Header" />
+
 <div align="center">
-  <img src="https://media.tenor.com/kT6gMVRA-cwAAAAj/sanrio-hello-kitty.gif" width="135" alt="Hello Kitty Sparkle" />
-  <h1 align="center">Hi there, I'm Salma 🌸</h1>
-  <h3 align="center">Web &amp; Machine Learning Developer · Unity Game Developer</h3>
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&pause=1300&color=EC4899&center=true&vCenter=true&width=440&height=34&lines=Building+Flask+%26+ML+web+apps;Making+games+with+Unity+%26+C%23;Open+to+internships+%26+dev+roles" alt="Typing SVG" />
-  <br/><br/>
   <a href="mailto:salmanrlfzyh24@gmail.com">
     <img src="https://img.shields.io/badge/Email-EC4899?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
@@ -74,9 +71,7 @@ Hey! I'm **Salma**, a developer working with **Python (Flask)**, **Machine Learn
 ---
 
 <div align="center">
-  <img src="https://media.tenor.com/TOAYvUEsFQMAAAAi/hello-kitty.gif" width="120" alt="Hello Kitty Footer" />
-  <br/>
-  <b>Thanks for visiting! (｡･ω･｡)ﾉ♡</b>
-  <br/>
-  <sub>Open to internships, dev roles, and collaborations — <a href="mailto:salmanrlfzyh24@gmail.com">salmanrlfzyh24@gmail.com</a></sub>
+  <em>Always learning, always building ♡</em> · <a href="mailto:salmanrlfzyh24@gmail.com">salmanrlfzyh24@gmail.com</a>
 </div>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=FF69B4&height=110&section=footer" width="100%" alt="Salma Footer" />
