@@ -18,7 +18,7 @@
 
 ## About Me
 
-<img src="https://media.tenor.com/aUDLZrT6eloAAAAj/hello-kitty.gif" width="195" align="right" alt="Pixel Hello Kitty GIF" />
+<img src="https://raw.githubusercontent.com/salmanrlfzyh24-tech/salmanrlfzyh24-tech/main/assets/salma-chibi.gif" width="215" align="right" alt="Salma Animated Chibi" />
 
 Hi! I'm **Salma**, a developer who loves building practical **Flask web applications**, integrating **Machine Learning** models into clean user interfaces, and creating interactive games with **Unity & C#**.
 
