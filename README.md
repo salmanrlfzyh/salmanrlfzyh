@@ -1,7 +1,9 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FFD1DC,50:FF69B4,100:EC4899&height=215&section=header&text=Salma&fontSize=58&fontColor=ffffff&fontAlignY=34&desc=Web%20%E2%9C%A7%20Machine%20Learning%20%E2%9C%A7%20Unity%20Game%20Developer&descSize=16&descAlignY=58" width="100%" alt="Salma Pink Banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=FF85B3&height=135&section=header" width="100%" alt="Salma Pink Header" />
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=EC4899&center=true&vCenter=true&width=560&lines=Hi+there!+I'm+Salma+%E2%99%A1;Python+%C2%B7+Flask+%C2%B7+Applied+Machine+Learning;Building+Pearl+Quest+in+Unity+%26+C%23;Open+to+Collaborations+%26+New+Projects" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1400&color=EC4899&center=true&vCenter=true&width=380&height=45&lines=Hi%2C+I'm+Salma+%F0%9F%8C%B8;Web+%26+ML+Developer;Unity+Game+Developer" alt="Hi, I'm Salma" />
+  <br/>
+  <sub><b>Web &amp; Machine Learning Developer · Unity Game Developer</b></sub>
   <br/><br/>
   <a href="mailto:salmanrlfzyh24@gmail.com">
     <img src="https://img.shields.io/badge/Email-EC4899?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
@@ -9,8 +11,11 @@
   <a href="https://github.com/salmanrlfzyh24-tech?tab=repositories">
     <img src="https://img.shields.io/badge/Repositories-FF69B4?style=for-the-badge&logo=github&logoColor=white" alt="Repositories" />
   </a>
-  <img src="https://img.shields.io/github/followers/salmanrlfzyh24-tech?style=for-the-badge&logo=github&logoColor=white&color=F472B6&labelColor=DB2777" alt="Followers" />
-  <img src="https://komarev.com/ghpvc/?username=salmanrlfzyh24-tech&label=Profile%20Views&color=EC4899&style=for-the-badge" alt="Profile Views" />
+  <a href="https://github.com/salmanrlfzyh24-tech/flask_salma">
+    <img src="https://img.shields.io/badge/Featured_App-F472B6?style=for-the-badge&logo=flask&logoColor=white" alt="Featured App" />
+  </a>
+  <br/><br/>
+  <img src="https://komarev.com/ghpvc/?username=salmanrlfzyh24-tech&label=Views&color=ff85b3&style=flat-square" alt="Profile Views" />
 </div>
 
 <br/>
@@ -83,4 +88,4 @@ Hi! I'm **Salma**, a developer passionate about building practical **Flask web a
   <em>✧ Always learning, always building with heart. ✧</em>
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:EC4899,50:FF69B4,100:FFD1DC&height=120&section=footer" width="100%" alt="Salma Pink Footer" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=FF85B3&height=105&section=footer" width="100%" alt="Salma Pink Footer" />
