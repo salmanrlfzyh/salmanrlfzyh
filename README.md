@@ -1,6 +1,9 @@
 <img src="./assets/wave-header.svg" width="100%" alt="Hi, I'm Salma!" />
 
 <div align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1300&color=EC4899&center=true&vCenter=true&width=430&height=32&lines=Python+%C2%B7+Flask+%C2%B7+Machine+Learning;Unity+6+%C2%B7+C%23+Game+Developer;Open+to+Internships+%26+Dev+Roles" alt="Typing SVG" />
+  <br/><br/>
+  <img src="https://img.shields.io/badge/Status-Open_to_Work-DB2777?style=for-the-badge&logo=sparkles&logoColor=white" alt="Open to Work" />
   <a href="mailto:salmanrlfzyh24@gmail.com">
     <img src="https://img.shields.io/badge/Email-EC4899?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
@@ -14,7 +17,8 @@
   <img src="https://komarev.com/ghpvc/?username=salmanrlfzyh24-tech&label=Profile%20views&color=ff85b3&style=flat-square" alt="Profile Views" />
 </div>
 
----
+<br/>
+<img src="./assets/pink-divider.svg" width="100%" alt="" />
 
 ## 🌸 About Me
 
@@ -29,8 +33,7 @@ Hey! I'm **Salma**, a developer working with **Python (Flask)**, **Machine Learn
 - 📫 **Reach me:** **[salmanrlfzyh24@gmail.com](mailto:salmanrlfzyh24@gmail.com)**
 
 <br clear="right"/>
-
----
+<img src="./assets/pink-divider.svg" width="100%" alt="" />
 
 ## 🛠️ Tech Stack
 
@@ -43,19 +46,23 @@ Hey! I'm **Salma**, a developer working with **Python (Flask)**, **Machine Learn
   <br/><br/>
   <p><b>Database &amp; Tools</b></p>
   <img src="https://skillicons.dev/icons?i=sqlite,git,github,vscode&theme=light" alt="Database and Tools" />
+  <br/><br/>
+  <sub>Also using: <code>Pandas</code> · <code>NumPy</code> · <code>Google Colab</code> · <code>Jinja2</code> · <code>Mermaid</code></sub>
 </div>
 
----
+<br/>
+<img src="./assets/pink-divider.svg" width="100%" alt="" />
 
 ## 🚀 Featured Projects
 
 | Project | Description | Tech Stack | Link |
 | :--- | :--- | :--- | :---: |
-| **Diabetes Prediction Panel (`flask_salma`)** | Clinical diabetes risk prediction app comparing **Decision Tree** &amp; **SVC** models with `StandardScaler` preprocessing. | `Python` `Flask` `scikit-learn` `Pandas` `HTML/CSS` | [Repo](https://github.com/salmanrlfzyh24-tech/flask_salma) |
-| **Phishly** *(Contributor)* | Hybrid phishing detection web app for URLs, emails, and messages with **SQLite** scan history and analytics dashboard. | `Python` `Flask` `SQLite` `JavaScript` `HTML/CSS` | [Repo](https://github.com/athadhiyahul/Phishly) |
-| **Pearl Quest** *(WIP)* | Underwater mermaid adventure game featuring custom fish &amp; jellyfish prefabs, hazards, and multi-stage levels. | `Unity 6` `C#` | *Local WIP* |
+| **Diabetes Prediction Panel (`flask_salma`)** | Clinical diabetes risk prediction app comparing **Decision Tree** &amp; **SVC** models with `StandardScaler` preprocessing. | `Python` `Flask` `scikit-learn` `Pandas` `HTML/CSS` | [![View Repo](https://img.shields.io/badge/View_Repo-EC4899?style=flat-square&logo=github&logoColor=white)](https://github.com/salmanrlfzyh24-tech/flask_salma) |
+| **Phishly** *(Contributor)* | Hybrid phishing detection web app for URLs, emails, and messages with **SQLite** scan history and analytics dashboard. | `Python` `Flask` `SQLite` `JavaScript` `HTML/CSS` | [![View Repo](https://img.shields.io/badge/View_Repo-FF69B4?style=flat-square&logo=github&logoColor=white)](https://github.com/athadhiyahul/Phishly) |
+| **Pearl Quest** *(WIP)* | Underwater mermaid adventure game featuring custom fish &amp; jellyfish prefabs, hazards, and multi-stage levels. | `Unity 6` `C#` | ![In Progress](https://img.shields.io/badge/In_Progress-F472B6?style=flat-square) |
 
----
+<br/>
+<img src="./assets/pink-divider.svg" width="100%" alt="" />
 
 ## 📊 GitHub Stats
 
@@ -66,12 +73,6 @@ Hey! I'm **Salma**, a developer working with **Python (Flask)**, **Machine Learn
   <img src="https://streak-stats.demolab.com/?user=salmanrlfzyh24-tech&background=fff0f5&border=f9a8d4&stroke=fbcfe8&ring=ec4899&fire=ff69b4&currStreakNum=831843&sideNums=831843&currStreakLabel=db2777&sideLabels=db2777&dates=be185d" alt="GitHub Streak" />
   <br/><br/>
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=salmanrlfzyh24-tech&bg_color=fff0f5&color=9d174d&line=ec4899&point=be185d&area=true&area_color=fbcfe8&border_color=f9a8d4&custom_title=Contribution%20Activity" width="95%" alt="Contribution Activity Graph" />
-</div>
-
----
-
-<div align="center">
-  <em>Always learning, always building ♡</em> · <a href="mailto:salmanrlfzyh24@gmail.com">salmanrlfzyh24@gmail.com</a>
 </div>
 
 <img src="./assets/wave-footer.svg" width="100%" alt="Salma Footer" />
