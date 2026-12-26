@@ -1,4 +1,4 @@
-<img src="./assets/wave-header.svg" width="100%" alt="Hi, I'm Salma!" />
+<img src="./assets/wave-header.gif" width="100%" alt="Hi, I'm Salma!" />
 
 <div align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1300&color=EC4899&center=true&vCenter=true&width=430&height=32&lines=Python+%C2%B7+Flask+%C2%B7+Machine+Learning;Unity+6+%C2%B7+C%23+Game+Developer;Open+to+Internships+%26+Dev+Roles" alt="Typing SVG" />
@@ -41,13 +41,13 @@ Hey! I'm **Salma**, a developer working with **Python (Flask)**, **Machine Learn
   <p><b>Languages</b></p>
   <img src="https://skillicons.dev/icons?i=py,cs,html,css,js&theme=light" alt="Programming Languages" />
   <br/><br/>
-  <p><b>Frameworks &amp; Libraries</b></p>
-  <img src="https://skillicons.dev/icons?i=flask,sklearn,unity&theme=light" alt="Frameworks and Libraries" />
+  <p><b>Frameworks, ML &amp; Game Engine</b></p>
+  <img src="https://skillicons.dev/icons?i=flask,bootstrap,sklearn,unity&theme=light" alt="Frameworks, ML and Game Engine" />
   <br/><br/>
-  <p><b>Database &amp; Tools</b></p>
-  <img src="https://skillicons.dev/icons?i=sqlite,git,github,vscode&theme=light" alt="Database and Tools" />
+  <p><b>Database, IDEs &amp; Tools</b></p>
+  <img src="https://skillicons.dev/icons?i=sqlite,git,github,vscode,visualstudio&theme=light" alt="Database, IDEs and Tools" />
   <br/><br/>
-  <sub>Also using: <code>Pandas</code> · <code>NumPy</code> · <code>Google Colab</code> · <code>Jinja2</code> · <code>Mermaid</code></sub>
+  <sub>Libraries &amp; APIs from my projects: <code>Pandas</code> · <code>NumPy</code> · <code>Jinja2</code> · <code>TF-IDF</code> · <code>Gemini REST API</code> · <code>Bootstrap Icons</code> · <code>Unity 2D URP</code> · <code>Google Colab</code> · <code>Mermaid</code></sub>
 </div>
 
 <br/>
@@ -58,8 +58,8 @@ Hey! I'm **Salma**, a developer working with **Python (Flask)**, **Machine Learn
 | Project | Description | Tech Stack | Link |
 | :--- | :--- | :--- | :---: |
 | **Diabetes Prediction Panel (`flask_salma`)** | Clinical diabetes risk prediction app comparing **Decision Tree** &amp; **SVC** models with `StandardScaler` preprocessing. | `Python` `Flask` `scikit-learn` `Pandas` `HTML/CSS` | [![View Repo](https://img.shields.io/badge/View_Repo-EC4899?style=flat-square&logo=github&logoColor=white)](https://github.com/salmanrlfzyh24-tech/flask_salma) |
-| **Phishly** *(Contributor)* | Hybrid phishing detection web app for URLs, emails, and messages with **SQLite** scan history and analytics dashboard. | `Python` `Flask` `SQLite` `JavaScript` `HTML/CSS` | [![View Repo](https://img.shields.io/badge/View_Repo-FF69B4?style=flat-square&logo=github&logoColor=white)](https://github.com/athadhiyahul/Phishly) |
-| **Pearl Quest** *(WIP)* | Underwater mermaid adventure game featuring custom fish &amp; jellyfish prefabs, hazards, and multi-stage levels. | `Unity 6` `C#` | ![In Progress](https://img.shields.io/badge/In_Progress-F472B6?style=flat-square) |
+| **Phishly** *(Contributor)* | Hybrid phishing detection web app for URLs, emails, and messages using **TF-IDF + Logistic Regression**, **Gemini AI**, and **SQLite** scan history. | `Python` `Flask` `Bootstrap 5` `SQLite` `JavaScript` `Gemini API` | [![View Repo](https://img.shields.io/badge/View_Repo-FF69B4?style=flat-square&logo=github&logoColor=white)](https://github.com/athadhiyahul/Phishly) |
+| **Pearl Quest** *(WIP)* | Underwater mermaid 2D game featuring fish AI patrol/spawner scripts, pearl &amp; trash mechanics, audio/menu systems, and custom animations. | `Unity 6 (2D URP)` `C#` `Visual Studio` | ![In Progress](https://img.shields.io/badge/In_Progress-F472B6?style=flat-square) |
 
 <br/>
 <img src="./assets/pink-divider.svg" width="100%" alt="" />
@@ -75,4 +75,4 @@ Hey! I'm **Salma**, a developer working with **Python (Flask)**, **Machine Learn
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=salmanrlfzyh24-tech&bg_color=fff0f5&color=9d174d&line=ec4899&point=be185d&area=true&area_color=fbcfe8&border_color=f9a8d4&custom_title=Contribution%20Activity" width="95%" alt="Contribution Activity Graph" />
 </div>
 
-<img src="./assets/wave-footer.svg" width="100%" alt="Salma Footer" />
+<img src="./assets/wave-footer.gif" width="100%" alt="Salma Footer" />
