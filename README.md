@@ -1,63 +1,59 @@
-<p align="center">
-  <img src="https://raw.githubusercontent.com/salmanrlfzyh24-tech/salmanrlfzyh24-tech/main/assets/hero-banner.svg" width="100%" alt="Salma Developer Portfolio Banner" />
-</p>
-
-<p align="center">
+<div align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=30&pause=1200&color=EC4899&center=true&vCenter=true&width=520&lines=Hi%2C+I'm+Salma+%E2%9C%A8;Web+%26+ML+Developer;Unity+C%23+Game+Developer" alt="Typing SVG" />
+  <br/>
+  <sub><b>Web &amp; Machine Learning Developer · Unity Game Developer · Indonesia</b></sub>
+  <br/><br/>
   <a href="mailto:salmanrlfzyh24@gmail.com">
-    <img src="https://img.shields.io/badge/Email-salmanrlfzyh24%40gmail.com-FCE7F3?style=flat-square&logo=gmail&logoColor=FFFFFF&labelColor=EC4899" alt="Email" />
+    <img src="https://img.shields.io/badge/Email-EC4899?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
   <a href="https://github.com/salmanrlfzyh24-tech?tab=repositories">
-    <img src="https://img.shields.io/badge/Repositories-View%20All-FCE7F3?style=flat-square&logo=github&logoColor=FFFFFF&labelColor=F472B6" alt="Repositories" />
+    <img src="https://img.shields.io/badge/Repositories-FF69B4?style=for-the-badge&logo=github&logoColor=white" alt="Repositories" />
   </a>
-  <img src="https://img.shields.io/github/followers/salmanrlfzyh24-tech?style=flat-square&logo=github&logoColor=FFFFFF&color=FCE7F3&labelColor=DB2777" alt="Followers" />
-  <img src="https://komarev.com/ghpvc/?username=salmanrlfzyh24-tech&label=Views&color=EC4899&style=flat-square" alt="Profile Views" />
-</p>
+  <img src="https://img.shields.io/github/followers/salmanrlfzyh24-tech?style=for-the-badge&logo=github&logoColor=white&color=F472B6&labelColor=DB2777" alt="Followers" />
+  <br/><br/>
+  <img src="https://komarev.com/ghpvc/?username=salmanrlfzyh24-tech&label=Profile%20views&color=EC4899&style=flat-square" alt="Profile Views" />
+</div>
 
-<br/>
+## About Me
 
-<img src="https://raw.githubusercontent.com/salmanrlfzyh24-tech/salmanrlfzyh24-tech/main/assets/salma-mascot.png" width="215" align="right" alt="Salma Coding Mascot" />
+<img src="https://media.tenor.com/_mYZWyrW3AUAAAAi/peach-goma-pc-night-keyboard-smashing.gif" width="210" align="right" alt="Coding Cat GIF" />
 
-### `01` — About
+Hi! I'm **Salma**, a developer who enjoys building practical **Flask web applications**, integrating **Machine Learning** models into clean interfaces, and creating interactive games with **Unity & C#**. Currently working on **Pearl Quest**, I love turning ideas into functional, well-designed projects.
 
-Designing and shipping **Flask web applications**, **Scikit-learn ML pipelines**, and interactive **Unity (C#)** games. I focus on pairing clean backend architecture with expressive dark-neon and pastel-rose interfaces.
-
-- **Currently Building:** *Pearl Quest* (Unity 6 · C#)
-- **Focus Areas:** Backend APIs (Flask, SQLite), Applied Machine Learning, Game Development
-- **Reach Me:** [salmanrlfzyh24@gmail.com](mailto:salmanrlfzyh24@gmail.com)
+- 🔭 Currently building: **Pearl Quest** (Unity 6 & C#)
+- 💡 Interests: Web Development, Applied Machine Learning, Game Dev
+- 📫 Reach me: **[salmanrlfzyh24@gmail.com](mailto:salmanrlfzyh24@gmail.com)**
 
 <br clear="right"/>
 
----
+## Tech Stack
 
-### `02` — Tech Stack
+<div align="center">
+  <p><b>Languages</b></p>
+  <img src="https://skillicons.dev/icons?i=py,cs,html,css,js&theme=light" alt="Programming Languages" />
+  <br/><br/>
+  <p><b>Frameworks &amp; Libraries</b></p>
+  <img src="https://skillicons.dev/icons?i=flask,sklearn,unity&theme=light" alt="Frameworks and Libraries" />
+  <br/><br/>
+  <p><b>Database &amp; Tools</b></p>
+  <img src="https://skillicons.dev/icons?i=sqlite,git,github,vscode&theme=light" alt="Database and Tools" />
+</div>
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/salmanrlfzyh24-tech/salmanrlfzyh24-tech/main/assets/tech-bento.svg" width="100%" alt="Salma Tech Stack Bento Grid" />
-</p>
+## Featured Projects
 
----
-
-### `03` — Selected Projects
-
-| Project | Summary | Core Stack |
+| Project | Description | Tech Stack |
 | :--- | :--- | :--- |
-| **[Diabetes Prediction Panel (`flask_salma`)](https://github.com/salmanrlfzyh24-tech/flask_salma)** | ML inference web app comparing **Decision Tree** and **SVC** classifiers with `StandardScaler` preprocessing and a dark neon-pink UI. | `Python` `Flask` `scikit-learn` `Pandas` `HTML/CSS` |
-| **[Phishly](https://github.com/athadhiyahul/Phishly)** *(Contributor)* | Hybrid phishing detection platform for URLs, emails, and messages featuring SQLite scan history and an interactive dashboard. | `Python` `Flask` `SQLite` `JavaScript` `HTML/CSS` |
-| **Pearl Quest** *(In Development)* | Interactive game project crafted with **Unity Engine** and **C#**. | `Unity 6` `C#` |
+| **[flask_salma](https://github.com/salmanrlfzyh24-tech/flask_salma)** | Diabetes Prediction Panel comparing Decision Tree &amp; SVC models with `StandardScaler` preprocessing and a dark neon-pink UI. | `Python` `Flask` `scikit-learn` `Pandas` `HTML/CSS` |
+| **[Phishly](https://github.com/athadhiyahul/Phishly)** *(Contributor)* | Hybrid phishing detection web platform for URLs, emails, and messages with SQLite scan history &amp; dashboard. | `Python` `Flask` `SQLite` `JavaScript` `HTML/CSS` |
+| **Pearl Quest** *(In Progress)* | Interactive game project built with Unity Engine and C#. | `Unity` `C#` |
 
----
+## GitHub Stats
 
-### `04` — Activity & Insights
-
-<p align="center">
-  <img height="175" src="https://github-readme-stats-eight-theta.vercel.app/api?username=salmanrlfzyh24-tech&show_icons=true&include_all_commits=true&count_private=true&bg_color=fff5f8&title_color=be185d&icon_color=ec4899&text_color=831843&border_color=f9a8d4" alt="GitHub Stats" />
-  <img height="175" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=salmanrlfzyh24-tech&layout=donut&bg_color=fff5f8&title_color=be185d&text_color=831843&border_color=f9a8d4" alt="Top Languages Donut" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=salmanrlfzyh24-tech&bg_color=fff5f8&color=9d174d&line=ec4899&point=be185d&area=true&area_color=f9a8d4&border_color=f9a8d4&custom_title=Contribution%20Pulse" width="100%" alt="Contribution Pulse Graph" />
-</p>
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/salmanrlfzyh24-tech/salmanrlfzyh24-tech/main/assets/footer.svg" width="100%" alt="Salma Profile Footer" />
-</p>
+<div align="center">
+  <img height="170" src="https://github-readme-stats-eight-theta.vercel.app/api?username=salmanrlfzyh24-tech&show_icons=true&include_all_commits=true&count_private=true&bg_color=fff0f5&title_color=ec4899&icon_color=db2777&text_color=831843&border_color=fbcfe8" alt="GitHub Stats" />
+  <img height="170" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=salmanrlfzyh24-tech&layout=donut&bg_color=fff0f5&title_color=ec4899&text_color=831843&border_color=fbcfe8" alt="Top Languages" />
+  <br/><br/>
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=salmanrlfzyh24-tech&bg_color=fff0f5&color=9d174d&line=ec4899&point=be185d&area=true&area_color=fbcfe8&border_color=fbcfe8&custom_title=Contribution%20Activity" width="95%" alt="Contribution Activity Graph" />
+  <br/><br/>
+  <i>Always learning, always creating ♡</i>
+</div>
