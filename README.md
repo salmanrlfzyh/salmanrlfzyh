@@ -18,7 +18,7 @@
 
 ## About Me
 
-<img src="https://raw.githubusercontent.com/salmanrlfzyh24-tech/salmanrlfzyh24-tech/main/assets/salma-chibi.gif" width="215" align="right" alt="Salma Animated Chibi" />
+<img src="https://raw.githubusercontent.com/salmanrlfzyh24-tech/salmanrlfzyh24-tech/main/assets/salma-chibi-anim.gif" width="225" align="right" alt="Salma Animated Chibi" />
 
 Hi! I'm **Salma**, a developer who loves building practical **Flask web applications**, integrating **Machine Learning** models into clean user interfaces, and creating interactive games with **Unity & C#**.
 
