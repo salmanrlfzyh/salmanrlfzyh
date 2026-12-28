@@ -28,7 +28,7 @@ Hey! I'm **Salma**, a developer working with **Python (Flask)**, **Machine Learn
 
 - 🧜‍♀️ **Currently building:** **Pearl Quest** — an underwater mermaid game in **Unity 6 & C#**
 - 🧠 **ML & Web:** Created **[flask_salma](https://github.com/salmanrlfzyh24-tech/flask_salma)**, a diabetes prediction web app using **Flask** &amp; **scikit-learn**
-- 🛡️ **Team project:** Contributed to **[Phishly](https://github.com/athadhiyahul/Phishly)** (Flask backend, SQLite history, UI &amp; Mermaid docs)
+- 🛡️ **Team project:** Contributed to **[Phishly](https://github.com/athadhiyahul/Phishly)** (Flask backend, SQLite history &amp; CSV export, Bootstrap UI, and Mermaid docs)
 - 🌱 **Exploring:** Backend APIs, applied ML workflows, and 2D game mechanics
 - 📫 **Reach me:** **[salmanrlfzyh24@gmail.com](mailto:salmanrlfzyh24@gmail.com)**
 
@@ -47,7 +47,7 @@ Hey! I'm **Salma**, a developer working with **Python (Flask)**, **Machine Learn
   <p><b>Database, IDEs &amp; Tools</b></p>
   <img src="https://skillicons.dev/icons?i=sqlite,git,github,vscode,visualstudio&theme=light" alt="Database, IDEs and Tools" />
   <br/><br/>
-  <sub>Libraries &amp; APIs from my projects: <code>Pandas</code> · <code>NumPy</code> · <code>Jinja2</code> · <code>TF-IDF</code> · <code>Gemini REST API</code> · <code>Bootstrap Icons</code> · <code>Unity 2D URP</code> · <code>Google Colab</code> · <code>Mermaid</code></sub>
+  <sub>Libraries &amp; tools from my projects: <code>Pandas</code> · <code>NumPy</code> · <code>Jinja2</code> · <code>TF-IDF</code> · <code>Chart.js</code> · <code>Bootstrap Icons</code> · <code>unittest</code> · <code>Unity 2D URP</code> · <code>Google Colab</code> · <code>Mermaid</code></sub>
 </div>
 
 <br/>
@@ -58,7 +58,7 @@ Hey! I'm **Salma**, a developer working with **Python (Flask)**, **Machine Learn
 | Project | Description | Tech Stack | Link |
 | :--- | :--- | :--- | :---: |
 | **Diabetes Prediction Panel (`flask_salma`)** | Clinical diabetes risk prediction app comparing **Decision Tree** &amp; **SVC** models with `StandardScaler` preprocessing. | `Python` `Flask` `scikit-learn` `Pandas` `HTML/CSS` | [![View Repo](https://img.shields.io/badge/View_Repo-EC4899?style=flat-square&logo=github&logoColor=white)](https://github.com/salmanrlfzyh24-tech/flask_salma) |
-| **Phishly** *(Contributor)* | Hybrid phishing detection web app for URLs, emails, and messages using **TF-IDF + Logistic Regression**, **Gemini AI**, and **SQLite** scan history. | `Python` `Flask` `Bootstrap 5` `SQLite` `JavaScript` `Gemini API` | [![View Repo](https://img.shields.io/badge/View_Repo-FF69B4?style=flat-square&logo=github&logoColor=white)](https://github.com/athadhiyahul/Phishly) |
+| **Phishly** *(Contributor)* | Hybrid phishing detection web app for URLs, emails, and messages — built **Flask** routes, **Bootstrap 5 + Chart.js** dashboard, **SQLite** scan history with **CSV export**, and **TF-IDF + Logistic Regression**. | `Python` `Flask` `Bootstrap 5` `SQLite` `Chart.js` `JavaScript` | [![View Repo](https://img.shields.io/badge/View_Repo-FF69B4?style=flat-square&logo=github&logoColor=white)](https://github.com/athadhiyahul/Phishly) |
 | **Pearl Quest** *(WIP)* | Underwater mermaid 2D game featuring fish AI patrol/spawner scripts, pearl &amp; trash mechanics, audio/menu systems, and custom animations. | `Unity 6 (2D URP)` `C#` `Visual Studio` | ![In Progress](https://img.shields.io/badge/In_Progress-F472B6?style=flat-square) |
 
 <br/>
