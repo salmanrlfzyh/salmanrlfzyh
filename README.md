@@ -9,8 +9,8 @@
   <a href="https://www.instagram.com/slmaaa.zyh/">
     <img src="https://img.shields.io/badge/Instagram-FF69B4?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
   </a>
-  <a href="mailto:salmanrlfzyh24@gmail.com">
-    <img src="https://img.shields.io/badge/Email-F472B6?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  <a href="https://mail.google.com/mail/?view=cm&fs=1&to=salmanrlfzyh24@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-F472B6?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
   </a>
   <a href="https://github.com/salmanrlfzyh24-tech?tab=repositories">
     <img src="https://img.shields.io/badge/Repositories-DB2777?style=for-the-badge&logo=github&logoColor=white" alt="Repositories" />
