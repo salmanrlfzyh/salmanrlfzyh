@@ -1,17 +1,19 @@
 <img src="./assets/wave-header.gif" width="100%" alt="Hi, I'm Salma!" />
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1300&color=EC4899&center=true&vCenter=true&width=440&height=32&lines=Next.js+%C2%B7+Laravel+%C2%B7+Flask+%C2%B7+Flutter;Applied+ML+%26+Unity+(C%23)+Game+Dev;Open+to+Internships+%26+Dev+Roles" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1300&color=EC4899&center=true&vCenter=true&width=460&height=32&lines=Full-Stack+Web+(Next.js+%C2%B7+Laravel+%C2%B7+Flask);Mobile+(Flutter)+%26+Applied+ML+%2F+IoT;Open+to+Internships+%26+Dev+Roles" alt="Typing SVG" />
   <br/><br/>
-  <img src="https://img.shields.io/badge/Status-Open_to_Work-DB2777?style=for-the-badge&logo=sparkles&logoColor=white" alt="Open to Work" />
+  <a href="https://www.linkedin.com/in/salmanrlfzyh/">
+    <img src="https://img.shields.io/badge/LinkedIn-EC4899?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://www.instagram.com/slmaaa.zyh/">
+    <img src="https://img.shields.io/badge/Instagram-FF69B4?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
+  </a>
   <a href="mailto:salmanrlfzyh24@gmail.com">
-    <img src="https://img.shields.io/badge/Email-EC4899?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+    <img src="https://img.shields.io/badge/Email-F472B6?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
   <a href="https://github.com/salmanrlfzyh24-tech?tab=repositories">
-    <img src="https://img.shields.io/badge/Repositories-FF69B4?style=for-the-badge&logo=github&logoColor=white" alt="Repositories" />
-  </a>
-  <a href="https://github.com/salmanrlfzyh24-tech/flask_salma">
-    <img src="https://img.shields.io/badge/flask__salma-F472B6?style=for-the-badge&logo=flask&logoColor=white" alt="flask_salma" />
+    <img src="https://img.shields.io/badge/Repositories-DB2777?style=for-the-badge&logo=github&logoColor=white" alt="Repositories" />
   </a>
   <br/><br/>
   <img src="https://komarev.com/ghpvc/?username=salmanrlfzyh24-tech&label=Profile%20views&color=ff85b3&style=flat-square" alt="Profile Views" />
@@ -24,13 +26,13 @@
 
 <img src="./assets/salma-chibi-anim.gif" width="230" align="right" alt="Salma Animated Chibi" />
 
-Hey! I'm **Salma**, a full-stack web, mobile, ML, and game developer building real-world apps across **Next.js (TypeScript)**, **Laravel (PHP)**, **Flask (Python)**, **Flutter (Dart)**, and **Unity (C#)**.
+Hey! I'm **Salma**, a full-stack web, mobile, and applied ML developer building real-world apps across **Next.js (TypeScript)**, **Laravel (PHP)**, **Flask (Python)**, and **Flutter (Dart)**.
 
 - 🌐 **Full-Stack Web:** Built event management &amp; bookmarking features on **[Polivents](https://github.com/mofaqihardiansyah/SISC)** (`Next.js` · `PostgreSQL` · `Drizzle`) and clinic reservation systems on **[Klinik Gigi Web](https://github.com/Sheva13/klinik_gigi)** (`Laravel` · `Blade` · `MySQL`).
 - 📱 **Mobile &amp; IoT:** Developed reservation flows on **[Klinik Gigi Mobile](https://github.com/wikadprly/klinikgigi)** and the Flutter dashboard + ML pipeline on **[AI Health Monitor](https://github.com/yayadile/tugasbesar-iot)**.
 - 🧠 **Applied ML &amp; Security:** Created **[flask_salma](https://github.com/salmanrlfzyh24-tech/flask_salma)** and contributed to **[Phishly](https://github.com/athadhiyahul/Phishly)** (`Flask` · `scikit-learn` · `Chart.js` · `SQLite`).
-- 🧜‍♀️ **Game Dev:** Currently building **Pearl Quest** — an underwater mermaid 2D game in **Unity 6 &amp; C#**.
-- 📫 **Reach me:** **[salmanrlfzyh24@gmail.com](mailto:salmanrlfzyh24@gmail.com)**
+- 🌱 **Open to:** Software Engineering, Web, Mobile, and ML internships or entry-level roles.
+- 📫 **Connect:** **[LinkedIn](https://www.linkedin.com/in/salmanrlfzyh/)** · **[Instagram](https://www.instagram.com/slmaaa.zyh/)** · **[salmanrlfzyh24@gmail.com](mailto:salmanrlfzyh24@gmail.com)**
 
 <br clear="right"/>
 <img src="./assets/pink-divider.svg" width="100%" alt="" />
@@ -39,15 +41,15 @@ Hey! I'm **Salma**, a full-stack web, mobile, ML, and game developer building re
 
 <div align="center">
   <p><b>Languages</b></p>
-  <img src="https://skillicons.dev/icons?i=py,ts,js,php,dart,cs,html,css&theme=light" alt="Programming Languages" />
+  <img src="https://skillicons.dev/icons?i=py,ts,js,php,dart,html,css&theme=light" alt="Programming Languages" />
   <br/><br/>
-  <p><b>Frameworks, ML &amp; Game Engine</b></p>
-  <img src="https://skillicons.dev/icons?i=nextjs,react,tailwind,laravel,flutter,flask,bootstrap,sklearn,unity&theme=light" alt="Frameworks, ML and Game Engine" />
+  <p><b>Frameworks &amp; Libraries</b></p>
+  <img src="https://skillicons.dev/icons?i=nextjs,react,tailwind,laravel,flutter,flask,bootstrap,sklearn&theme=light" alt="Frameworks and Libraries" />
   <br/><br/>
-  <p><b>Databases, IDEs &amp; Tools</b></p>
-  <img src="https://skillicons.dev/icons?i=postgres,mysql,sqlite,git,github,vscode,visualstudio&theme=light" alt="Databases, IDEs and Tools" />
+  <p><b>Databases &amp; Tools</b></p>
+  <img src="https://skillicons.dev/icons?i=postgres,mysql,sqlite,git,github,vscode&theme=light" alt="Databases and Tools" />
   <br/><br/>
-  <sub>Libraries &amp; tools from my projects: <code>Drizzle ORM</code> · <code>shadcn/ui</code> · <code>AdminLTE</code> · <code>Pandas</code> · <code>NumPy</code> · <code>SHAP</code> · <code>TF-IDF</code> · <code>Chart.js</code> · <code>Jinja2</code> · <code>unittest</code> · <code>Unity 2D URP</code> · <code>Google Colab</code> · <code>Mermaid</code></sub>
+  <sub>Libraries &amp; tools from my projects: <code>Drizzle ORM</code> · <code>shadcn/ui</code> · <code>AdminLTE</code> · <code>Pandas</code> · <code>NumPy</code> · <code>SHAP</code> · <code>TF-IDF</code> · <code>Chart.js</code> · <code>Jinja2</code> · <code>unittest</code> · <code>C++ / Arduino</code> · <code>Google Colab</code> · <code>Mermaid</code></sub>
 </div>
 
 <br/>
@@ -63,7 +65,6 @@ Hey! I'm **Salma**, a full-stack web, mobile, ML, and game developer building re
 | **Phishly** | Contributor | Hybrid phishing detection web app (URLs/emails/messages); built Flask routes, Bootstrap 5 + Chart.js dashboard, SQLite CSV export, and `unittest`. | `Python` `Flask` `Bootstrap 5` `SQLite` `Chart.js` `scikit-learn` | [![View Repo](https://img.shields.io/badge/View_Repo-EC4899?style=flat-square&logo=github&logoColor=white)](https://github.com/athadhiyahul/Phishly) |
 | **Diabetes Prediction Panel (`flask_salma`)** | Creator | Clinical diabetes risk prediction app comparing **Decision Tree** &amp; **SVC** models with `StandardScaler` preprocessing. | `Python` `Flask` `scikit-learn` `Pandas` `HTML/CSS` | [![View Repo](https://img.shields.io/badge/View_Repo-FF69B4?style=flat-square&logo=github&logoColor=white)](https://github.com/salmanrlfzyh24-tech/flask_salma) |
 | **AI Health Monitor IoT (`tugasbesar-iot`)** | Contributor | Smart IoT health monitoring project; contributed the Flutter dashboard/history/settings app, Python ML/SHAP scripts, and Arduino code. | `Flutter` `Dart` `Python` `SHAP` `C++ / Arduino` | [![View Repo](https://img.shields.io/badge/View_Repo-F472B6?style=flat-square&logo=github&logoColor=white)](https://github.com/yayadile/tugasbesar-iot) |
-| **Pearl Quest** | Creator *(WIP)* | Underwater mermaid 2D game featuring fish AI patrol/spawner scripts, pearl &amp; trash mechanics, audio/menu systems, and animations. | `Unity 6 (2D URP)` `C#` `Visual Studio` | ![Local Project](https://img.shields.io/badge/Local_WIP-DB2777?style=flat-square) |
 
 <br/>
 <img src="./assets/pink-divider.svg" width="100%" alt="" />
